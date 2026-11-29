@@ -1,0 +1,3 @@
+mesh_label,h_metal_nm,h_gap_nm,n_tets,ndof,Q_ext_pw_L,Q_abs_pw_L,hotspot_enhancement_max,gap_center_enhancement_mean
+coarse_no_gap_zone,4.054,,10542,105099,0.6211,0.3418,62.357,34.175
+refined_gap_1.45nm,2.9,1.45,17238,171549,0.6155,0.3343,63.892,33.754

@@ -1,0 +1,7 @@
+Material,a_nm,d_over_a,N_spheres,wavelength_nm,h_spacer_nm,h_eff_nm,ndof,solve_time_s,P_sub_fraction_pct,ratio_P_Si_to_P_metal,ratio_cda_FGR,recovery_energy_balance_pct,transmission_recovery_pct,T_end_sub,recovery_cda_FGR_pct,L_prop_fem_um,fit_r2,regime_flag
+Ag,15.0,3.0,5,342.72,0.0,0.5,165933,70.17,65.85,1.9287,3.0,34.15,8.63,0.0206,21.95,0.0407,0.9998,stop_band
+Ag,15.0,3.0,5,342.72,4.0,4.0,155547,57.78,51.75,1.0727,1.4764,48.25,44.45,0.1728,37.45,0.0752,0.9993,exponential
+Ag,15.0,3.0,5,342.72,8.0,8.0,161169,65.36,36.72,0.5802,0.8316,63.28,76.43,0.4125,52.21,,0.5283,standing_wave
+Ag,15.0,3.0,5,342.72,15.0,15.0,170697,67.84,25.63,0.3447,0.3747,74.37,91.1,0.5352,71.25,,0.2445,standing_wave
+Ag,15.0,3.0,5,342.72,25.0,25.0,191946,95.1,19.43,0.2411,0.1603,80.57,101.83,0.6248,85.47,,0.1079,standing_wave
+Ag,15.0,3.0,5,342.72,40.0,40.0,187506,87.06,14.78,0.1734,0.062,85.22,103.93,0.6663,93.86,,0.0488,standing_wave

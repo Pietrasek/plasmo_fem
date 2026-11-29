@@ -1,0 +1,4 @@
+mesh_label,h_metal_nm,h_near_nm,h_sub_near_nm,h_sub_nm,h_pml_sub_nm,n_tets,ndof,solve_time_s,P_metal,P_Si,ratio_P_Si_to_P_metal,recovery_energy_balance_pct,rel_change_vs_prev_pct
+coarse_si,5.357,7.5,10.0,28.0,40.0,9035,90381,18.57,4.0932580084991205e-06,7.758110270987143e-06,1.8953,34.54,
+medium_si,5.357,7.143,5.8,18.0,22.0,12657,127032,38.26,4.1504767145246195e-06,7.859563959686998e-06,1.8937,34.56,-0.08
+converged_si,5.357,7.143,5.0,16.0,20.0,16654,165933,70.17,4.0649894245385035e-06,7.839956599495176e-06,1.9287,34.15,1.85

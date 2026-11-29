@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plasmo-fem"
+version = "0.1.0"
+description = "Open-source 3D full-wave FEM package (NGSolve/Netgen) for plasmon-polariton metallic nanosphere chains and quantum emitter coupling"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Piotr Jakubowski" },
+]
+keywords = [
+    "plasmonics",
+    "nanoplasmonics",
+    "FEM",
+    "NGSolve",
+    "electromagnetics",
+    "Purcell factor",
+    "metallic nanosphere chain",
+]
+dependencies = [
+    "ngsolve>=6.2",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+plasmo-fem-validate = "plasmo_fem.cli:main_validate"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
